@@ -1,4 +1,4 @@
-package com.zosh.response;
+package com.harshal.response;
 
 import lombok.Data;
 

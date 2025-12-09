@@ -1,11 +1,11 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.security.PrivateKey;
 import java.util.HashSet;
 import java.util.Set;
 
-import com.zosh.domain.PaymentMethod;
-import com.zosh.domain.PaymentOrderStatus;
+import com.harshal.domain.PaymentMethod;
+import com.harshal.domain.PaymentOrderStatus;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

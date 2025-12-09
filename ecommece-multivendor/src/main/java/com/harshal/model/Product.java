@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -23,7 +23,6 @@ import lombok.Setter;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-@EqualsAndHashCode
 public class Product {
 	
 	@Id

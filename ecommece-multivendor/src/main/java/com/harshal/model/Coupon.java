@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.time.LocalDate;
 import java.util.HashSet;

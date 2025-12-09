@@ -1,6 +1,6 @@
-package com.zosh.model;
+package com.harshal.model;
 
-import com.zosh.domain.PaymentStatus;
+import com.harshal.domain.PaymentStatus;
 
 import lombok.Data;
 

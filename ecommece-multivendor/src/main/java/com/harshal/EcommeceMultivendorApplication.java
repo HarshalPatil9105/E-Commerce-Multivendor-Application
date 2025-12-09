@@ -1,4 +1,4 @@
-package com.zosh;
+package com.harshal;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

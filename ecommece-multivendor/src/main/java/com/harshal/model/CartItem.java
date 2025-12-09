@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
@@ -29,6 +29,7 @@ public class CartItem {
 	@JsonIgnore
 	private Cart cart;
 	
+	@ManyToOne
 	private Product product;
 	
 	private String size;

@@ -1,4 +1,4 @@
-package com.zosh.domain;
+package com.harshal.domain;
 
 public enum AccountStatus {
 

@@ -1,7 +1,7 @@
-package com.zosh.model;
+package com.harshal.model;
 
-import com.zosh.domain.AccountStatus;
-import com.zosh.domain.USER_ROLE;
+import com.harshal.domain.AccountStatus;
+import com.harshal.domain.USER_ROLE;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;

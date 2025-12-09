@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 public enum OrderStatus {
 

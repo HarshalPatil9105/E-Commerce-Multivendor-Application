@@ -1,8 +1,9 @@
-package com.zosh.controller;
+package com.harshal.controller;
 
-import com.zosh.response.ApiResponse;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.harshal.response.ApiResponse;
 
 
 @RestController

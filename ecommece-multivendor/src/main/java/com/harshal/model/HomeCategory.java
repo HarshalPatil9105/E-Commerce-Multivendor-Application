@@ -1,4 +1,6 @@
-package com.zosh.model;
+package com.harshal.model;
+
+import com.harshal.domain.HomeCategorySection;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -21,4 +23,10 @@ public class HomeCategory {
 	@Id
 	@GeneratedValue(strategy = GenerationType.AUTO)
 	private Long id;
+	
+	private String name;
+	private String image;
+	private String categoryId;
+	private HomeCategorySection section;
+	
 }

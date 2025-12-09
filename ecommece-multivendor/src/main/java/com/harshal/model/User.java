@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.util.HashSet;
 import java.util.Set;
@@ -7,7 +7,7 @@ import org.hibernate.annotations.ManyToAny;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.zosh.domain.USER_ROLE;
+import com.harshal.domain.USER_ROLE;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -16,6 +16,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.ManyToMany;
 import jakarta.persistence.OneToMany;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -27,6 +28,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @EqualsAndHashCode
+@Data
 public class User {
 
 	@Id
@@ -49,7 +51,5 @@ public class User {
 	
 	@ManyToMany
 	@JsonIgnore
-	private Set<Coupon> usedCoupons = new HashSet<>();
-	
-	
+	private Set<Coupon> usedCoupons = new HashSet<>();	
 }

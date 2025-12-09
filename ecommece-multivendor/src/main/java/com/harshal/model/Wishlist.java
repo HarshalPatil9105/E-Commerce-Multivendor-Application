@@ -1,4 +1,4 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.util.HashSet;
 import java.util.Set;

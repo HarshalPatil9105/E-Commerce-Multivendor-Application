@@ -1,10 +1,10 @@
-package com.zosh.model;
+package com.harshal.model;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.zosh.domain.PaymentStatus;
+import com.harshal.domain.PaymentStatus;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Embedded;
@@ -14,6 +14,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
+import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
@@ -26,6 +27,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @EqualsAndHashCode
+@Table(name="orders")
 public class Order {
 	
 	@Id
